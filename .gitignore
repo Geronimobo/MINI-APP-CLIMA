@@ -1,0 +1,13 @@
+# dependencies
+/node_modules
+
+# next
+/.next
+/out
+
+# env
+.env*
+
+# editor
+/.vscode
+.DS_Store
