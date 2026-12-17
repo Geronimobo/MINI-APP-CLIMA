@@ -1,31 +1,26 @@
-# Mini‑App Clima (Next.js 14 + TS + Tailwind)
+# Mini App Clima
 
-App de práctica que consulta Open‑Meteo para clima actual y pronóstico de 3 días, con buscador y favoritos.
+Weather app built with Next.js 14, TypeScript and Tailwind, using the Open-Meteo API for current conditions and a three-day forecast.
 
-## Requisitos
-- Node 18+
+Live at https://mini-app-clima.vercel.app
 
-## Instalación
+## Features
+
+- City search with debounce and up to five suggestions
+- Current temperature, humidity and conditions
+- Hourly temperature table covering about 72 hours
+- Favourites saved in localStorage, with their own page at /favoritos
+- Loading, error and empty states, with labelled and accessible inputs
+
+## Running it
+
 ```bash
-npm i
+npm install
 npm run dev
 ```
 
-Abre http://localhost:3000
+Requires Node 18 or newer. Then open http://localhost:3000
 
-## Despliegue en Vercel
-1. Crea un repo en GitHub y sube el código.
-2. Entra a Vercel → New Project → Importa el repo → Framework: Next.js → Deploy.
+## Data
 
-## Funcionalidades
-- Búsqueda por ciudad con debounce (≥300 ms) y hasta 5 sugerencias.
-- Vista de clima con temperatura, humedad y estado (weather code).
-- Tabla con evolución horaria de temperatura (hasta 72 h ≈ 3 días).
-- Favoritos en `localStorage` y página `/favoritos`.
-
-## Accesibilidad y estados
-- Mensajes de Cargando / Error / Sin resultados.
-- Inputs con `label` y `aria`.
-
-## Créditos de datos
-- https://open-meteo.com/
+Weather data from https://open-meteo.com
